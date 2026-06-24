@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "352063488104",
+    "project_id": "findit-lostfound-ce260",
+    "storage_bucket": "findit-lostfound-ce260.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:352063488104:android:eec3d2a3abaa8894febbdd",
+        "android_client_info": {
+          "package_name": "com.example.project1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5Xx4R4zXa3CPVWBAiaWaAE678p5iTFls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
